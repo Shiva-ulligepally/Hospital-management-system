@@ -1,0 +1,14 @@
+# Node
+node_modules/
+
+# Frontend build
+hospital-frontend/dist/
+
+# Backend build
+hospital-backend/target/
+
+# Env
+.env
+
+# Logs
+*.log

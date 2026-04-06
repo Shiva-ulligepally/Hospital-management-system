@@ -1,0 +1,16 @@
+target/
+bin/
+.git
+.gitignore
+.DS_Store
+node_modules/
+dist/
+.env
+.vscode
+.idea
+*.log
+*.class
+*.jar
+*.war
+*.ear
+*.iml
